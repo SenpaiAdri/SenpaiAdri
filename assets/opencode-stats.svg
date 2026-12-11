@@ -167,16 +167,13 @@
 <rect x="523.0" y="290.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="541.0" y="290.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="577.0" y="218.0" width="18" height="18" fill="#ced3e2"/>
-<rect x="595.0" y="218.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="613.0" y="218.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="577.0" y="236.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="613.0" y="236.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="577.0" y="254.0" width="18" height="18" fill="#ced3e2"/>
+<rect x="595.0" y="254.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="613.0" y="254.0" width="18" height="18" fill="#ced3e2"/>
-<rect x="577.0" y="272.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="613.0" y="272.0" width="18" height="18" fill="#ced3e2"/>
-<rect x="577.0" y="290.0" width="18" height="18" fill="#ced3e2"/>
-<rect x="595.0" y="290.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="613.0" y="290.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="649.0" y="290.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="685.0" y="218.0" width="18" height="18" fill="#ced3e2"/>
@@ -187,7 +184,6 @@
 <rect x="685.0" y="254.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="703.0" y="254.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="721.0" y="254.0" width="18" height="18" fill="#ced3e2"/>
-<rect x="685.0" y="272.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="721.0" y="272.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="685.0" y="290.0" width="18" height="18" fill="#ced3e2"/>
 <rect x="703.0" y="290.0" width="18" height="18" fill="#ced3e2"/>
@@ -540,7 +536,7 @@
 <rect x="1012.4" y="449.6" width="4" height="4" fill="#332e44"/>
 <rect x="1012.4" y="466.2" width="4" height="4" fill="#332e44"/>
 <rect x="1009.4" y="479.9" width="10" height="10" rx="1.5" fill="#463a63"/>
-<rect x="1009.4" y="496.5" width="10" height="10" rx="1.5" fill="#7a5fb4"/>
+<rect x="1009.4" y="496.5" width="10" height="10" rx="1.5" fill="#a78bfa"/>
 <rect x="1009.4" y="513.2" width="10" height="10" rx="1.5" fill="#463a63"/>
 <rect x="1026.0" y="413.3" width="10" height="10" rx="1.5" fill="#a78bfa"/>
 <rect x="1029.0" y="433.0" width="4" height="4" fill="#332e44"/>
@@ -551,8 +547,8 @@
 <rect x="1026.0" y="513.2" width="10" height="10" rx="1.5" fill="#a78bfa"/>
 <rect x="1045.7" y="416.3" width="4" height="4" fill="#332e44"/>
 <rect x="1042.7" y="430.0" width="10" height="10" rx="1.5" fill="#a78bfa"/>
-<rect x="1045.7" y="449.6" width="4" height="4" fill="#332e44"/>
-<rect x="1045.7" y="466.2" width="4" height="4" fill="#332e44"/>
+<rect x="1042.7" y="446.6" width="10" height="10" rx="1.5" fill="#7a5fb4"/>
+<rect x="1042.7" y="463.2" width="10" height="10" rx="1.5" fill="#463a63"/>
 <rect x="1045.7" y="482.9" width="4" height="4" fill="#332e44"/>
 <rect x="1045.7" y="499.5" width="4" height="4" fill="#332e44"/>
 <rect x="1045.7" y="516.2" width="4" height="4" fill="#332e44"/>
@@ -577,9 +573,9 @@
 <text x="1039.4" y="400.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="13" font-weight="normal" fill="#9295c4" text-anchor="start">Dec</text>
 <text x="281.6" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">12 days</text>
 <text x="281.6" y="620.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="14" font-weight="normal" fill="#7c7fa1" text-anchor="middle">best streak</text>
-<text x="640.0" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">133</text>
+<text x="640.0" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">135</text>
 <text x="640.0" y="620.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="14" font-weight="normal" fill="#7c7fa1" text-anchor="middle">active days</text>
-<text x="998.4" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">309</text>
+<text x="998.4" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">311</text>
 <text x="998.4" y="620.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="14" font-weight="normal" fill="#7c7fa1" text-anchor="middle">sessions</text>
 <text x="1184.0" y="674.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="14" font-weight="normal" fill="#7c7fa1" text-anchor="end">opencode.ai</text>
 </svg>
