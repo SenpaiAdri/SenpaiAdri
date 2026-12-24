@@ -564,7 +564,7 @@
 <rect x="1046.0" y="416.0" width="4" height="4" fill="#332e44"/>
 <rect x="1046.0" y="432.0" width="4" height="4" fill="#332e44"/>
 <rect x="1046.0" y="448.0" width="4" height="4" fill="#332e44"/>
-<rect x="1046.0" y="464.0" width="4" height="4" fill="#332e44"/>
+<rect x="1043.0" y="461.0" width="10" height="10" rx="1.5" fill="#463a63"/>
 <rect x="1046.0" y="480.0" width="4" height="4" fill="#332e44"/>
 <rect x="1046.0" y="496.0" width="4" height="4" fill="#332e44"/>
 <rect x="1046.0" y="512.0" width="4" height="4" fill="#332e44"/>
@@ -589,9 +589,9 @@
 <text x="1008.0" y="400.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="13" font-weight="normal" fill="#9295c4" text-anchor="start">Dec</text>
 <text x="281.6" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">12 days</text>
 <text x="281.6" y="620.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="14" font-weight="normal" fill="#7c7fa1" text-anchor="middle">best streak</text>
-<text x="640.0" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">139</text>
+<text x="640.0" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">140</text>
 <text x="640.0" y="620.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="14" font-weight="normal" fill="#7c7fa1" text-anchor="middle">active days</text>
-<text x="998.4" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">322</text>
+<text x="998.4" y="596.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#d8ddef" text-anchor="middle">323</text>
 <text x="998.4" y="620.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="14" font-weight="normal" fill="#7c7fa1" text-anchor="middle">sessions</text>
 <text x="1184.0" y="674.0" font-family="ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="14" font-weight="normal" fill="#7c7fa1" text-anchor="end">opencode.ai</text>
 </svg>
